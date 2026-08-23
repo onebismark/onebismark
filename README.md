@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Bismark</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&center=true&vCenter=true&width=800&lines=Web+Developer+%26+Creator;Founder+of+Markmix+Digital  ;Turning+Ideas+Into+Digital+Reality;Linux+Lover;FOSS+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=007ACC&center=true&vCenter=true&width=800&lines=Web+Developer+%26+Creator;Founder+of+Markmix+Digital;Turning+Ideas+Into+Digital+Reality;Linux+Lover;FOSS+Enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -64,10 +64,10 @@ I am a web developer and the founder of Markmix Digital based in Kumasi, Ghana. 
 
 These are some of the web applications and digital tools I have designed and deployed under Markmix Digital:
 
-* **[ZIP Creator & Extractor](https://www.markmixstudios.com/tools/zip-extractor)** – High-performance tools to compress and extract ZIP archives directly on the client side.
-* **[QR Code Generator](https://www.markmixstudios.com/tools/qr-generator)** – A fast utility to generate clean vector QR codes instantly.
-* **[Age Calculator](https://www.markmixstudios.com/tools/age-calculator)** – A straightforward, highly accurate application for date and milestone calculations.
-* **[File Converter](https://www.markmixstudios.com/tools/file-converter)** – Secure, browser-based asset conversion utility.
+* **[ZIP Creator & Extractor](https://www.markmixdigital.com/tools/zip-extractor)** – High-performance tools to compress and extract ZIP archives directly on the client side.
+* **[QR Code Generator](https://www.markmixdigital.com/tools/qr-generator)** – A fast utility to generate clean vector QR codes instantly.
+* **[Age Calculator](https://www.markmixdigital.com/tools/age-calculator)** – A straightforward, highly accurate application for date and milestone calculations.
+* **[File Converter](https://www.markmixdigital.com/tools/file-converter)** – Secure, browser-based asset conversion utility.
 
 ---
 
@@ -91,12 +91,12 @@ These are some of the web applications and digital tools I have designed and dep
 ### Get In Touch
 
 <p align="left">
-  <a href="https://www.markmixstudios.com" target="_blank"><img src="https://img.shields.io/badge/Website-Visit-orange?style=for-the-badge&logo=google-chrome" alt="website"/></a>
+  <a href="https://www.markmixdigital.com" target="_blank"><img src="https://img.shields.io/badge/Website-Visit-orange?style=for-the-badge&logo=google-chrome" alt="website"/></a>
   <a href="https://instagram.com/onebismark_" target="_blank"><img src="https://img.shields.io/badge/Instagram-onebismark__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://twitter.com/onebismark_" target="_blank"><img src="https://img.shields.io/badge/X-onebismark__-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://bismark.blacksky.app" target="_blank"><img src="https://img.shields.io/badge/Bluesky-bismark-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky"/></a>
   <a href="mailto:iamlordbismark@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.markmixstudios.com/contact" target="_blank"><img src="https://img.shields.io/badge/Contact_Form-Get_in_Touch-green?style=for-the-badge&logo=minutemailer" alt="Contact Form"/></a>
+  <a href="https://www.markmixdigital.com/contact" target="_blank"><img src="https://img.shields.io/badge/Contact_Form-Get_in_Touch-green?style=for-the-badge&logo=minutemailer" alt="Contact Form"/></a>
 </p>
 
 <p align="left" style="margin-top: 20px;">
