@@ -95,7 +95,7 @@ These are some of the web applications and digital tools I have designed and dep
   <a href="https://instagram.com/onebismark_" target="_blank"><img src="https://img.shields.io/badge/Instagram-onebismark__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://twitter.com/onebismark_" target="_blank"><img src="https://img.shields.io/badge/X-onebismark__-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://bismark.blacksky.app" target="_blank"><img src="https://img.shields.io/badge/Bluesky-bismark-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky"/></a>
-  <a href="mailto:bismarkagyapong2007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:iamlordbismark@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.markmixstudios.com/contact" target="_blank"><img src="https://img.shields.io/badge/Contact_Form-Get_in_Touch-green?style=for-the-badge&logo=minutemailer" alt="Contact Form"/></a>
 </p>
 
