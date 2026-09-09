@@ -73,7 +73,7 @@ These are some of the web applications and digital tools I have designed and dep
 
 ### Environment & Setup
 
-* **Operating Systems:** Fedora Linux (Primary) + Windows 10
+* **Operating Systems:** Fedora Linux (Primary) + Windows 11
 * **Hosting & CI/CD:** GitHub Pages, Vercel, and Netlify
 * **Development Focus:** Practical web solutions, offline compatibility, and decentralized networking profiles
 
