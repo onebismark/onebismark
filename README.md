@@ -82,8 +82,12 @@ These are some of the web applications and digital tools I have designed and dep
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=onebismark&show_icons=true&theme=tokyonight" alt="GitHub Stats" width="400" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=onebismark&layout=compact&theme=tokyonight" alt="Top Languages" width="350" />
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api?username=onebismark&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onebismark&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  </a>
 </p>
 
 ---
