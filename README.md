@@ -73,22 +73,13 @@ These are some of the web applications and digital tools I have designed and dep
 
 ### Environment & Setup
 
-* **Operating Systems:** Fedora Linux (Primary) + Windows 11
+* **Operating Systems:** endeavourOS Linux (Primary) + Customized Windows 11
 * **Hosting & CI/CD:** GitHub Pages, Vercel, and Netlify
 * **Development Focus:** Practical web solutions, offline compatibility, and decentralized networking profiles
 
 ---
 
-### Stats
 
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=onebismark&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onebismark&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </a>
-</p>
 
 ---
 
